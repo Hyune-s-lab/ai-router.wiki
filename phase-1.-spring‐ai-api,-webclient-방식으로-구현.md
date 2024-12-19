@@ -1,0 +1,2 @@
+- 자유도를 위해 spring-ai 의 api 방식과 (<-> mode 방식) webclient 직접 호출 방식을 지원 합니다.
+    - request 를 할 때 header 를 통해 조작할 수 있습니다.
